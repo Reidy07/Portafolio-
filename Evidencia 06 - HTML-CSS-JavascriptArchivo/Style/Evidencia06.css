@@ -1,0 +1,40 @@
+body {
+    background-color: #f8f9fa;
+}
+
+h1 {
+    color: #007bff;
+}
+
+#resultado {
+    font-size: 1.5rem;
+    color: #28a745;
+    font-weight: bold;
+}
+
+#mensaje {
+    font-size: 1.5rem;
+    color: #28a745;
+    font-weight: bold;
+}
+
+#mensaje2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.table-container {
+    display: flex;
+    justify-content: center;
+}
+
+.table {
+    width: auto;
+    border: 2px solid #007bff;
+}
+
+p{
+    font-size: 19px;
+    color:#28a745;
+    font-family: Arial, Helvetica, sans-serif;
+}
